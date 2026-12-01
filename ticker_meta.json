@@ -66234,5 +66234,13 @@
   "HTOEU": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "7889.TWO": {
+    "sector": "",
+    "industry": ""
+  },
+  "POWB": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction"
   }
 }
