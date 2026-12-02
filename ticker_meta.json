@@ -66242,5 +66242,81 @@
   "POWB": {
     "sector": "Industrials",
     "industry": "Engineering & Construction"
+  },
+  "00421A.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "00422A.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "00423A.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "00425A.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "009830.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "AGII": {
+    "sector": "",
+    "industry": ""
+  },
+  "AGXI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "CGII": {
+    "sector": "",
+    "industry": ""
+  },
+  "CPQL": {
+    "sector": "",
+    "industry": ""
+  },
+  "DINK": {
+    "sector": "",
+    "industry": ""
+  },
+  "DRFT": {
+    "sector": "",
+    "industry": ""
+  },
+  "FII": {
+    "sector": "",
+    "industry": ""
+  },
+  "GSEF": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "GSGF": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "GSVF": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "GSXF": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "NDII": {
+    "sector": "",
+    "industry": ""
+  },
+  "NLST": {
+    "sector": "Technology",
+    "industry": "Electronics & Computer Distribution"
+  },
+  "RACV": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies"
   }
 }
