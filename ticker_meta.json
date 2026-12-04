@@ -66318,5 +66318,81 @@
   "RACV": {
     "sector": "Financial Services",
     "industry": "Shell Companies"
+  },
+  "AECO": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "CPQI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "DDRX": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "ELRY": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "ELRYW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "FCEX": {
+    "sector": "",
+    "industry": ""
+  },
+  "JIDG": {
+    "sector": "",
+    "industry": ""
+  },
+  "MEMT": {
+    "sector": "",
+    "industry": ""
+  },
+  "MLRX": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "MRVQ": {
+    "sector": "",
+    "industry": ""
+  },
+  "OAKB": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "OPTC": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "PFDM": {
+    "sector": "",
+    "industry": ""
+  },
+  "QUAT": {
+    "sector": "",
+    "industry": ""
+  },
+  "SPAT": {
+    "sector": "",
+    "industry": ""
+  },
+  "SUPA": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "VLOX": {
+    "sector": "",
+    "industry": ""
+  },
+  "XPU": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "XVAI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
