@@ -66394,5 +66394,33 @@
   "XVAI": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "CPMN": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "FDVS": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "HYUG": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "NTH": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "NTH-W": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SAMU": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SKHH": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
