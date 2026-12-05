@@ -66422,5 +66422,9 @@
   "SKHH": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "FBLLU": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies"
   }
 }
