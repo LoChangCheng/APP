@@ -66426,5 +66426,45 @@
   "FBLLU": {
     "sector": "Financial Services",
     "industry": "Shell Companies"
+  },
+  "00993B.TWO": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "HFA": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "OMSW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SCFL": {
+    "sector": "",
+    "industry": ""
+  },
+  "SCNC": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SCSV": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SCVA": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SMDS": {
+    "sector": "Consumer Cyclical",
+    "industry": "Packaging & Containers"
+  },
+  "TSGB": {
+    "sector": "",
+    "industry": ""
+  },
+  "ZYMX": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
