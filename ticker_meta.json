@@ -66466,5 +66466,65 @@
   "ZYMX": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "AOMC": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "BHAI": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies"
+  },
+  "BHAIR": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "CAGQ": {
+    "sector": "",
+    "industry": ""
+  },
+  "CCLO": {
+    "sector": "",
+    "industry": ""
+  },
+  "EZAI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "EZSX": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "GICP": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "JHMC": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "NACB": {
+    "sector": "Financial Services",
+    "industry": "Banks - Regional"
+  },
+  "QC": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "STSY": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "TLWR": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology"
+  },
+  "TRLN": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "WQLC": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
