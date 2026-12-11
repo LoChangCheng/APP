@@ -66526,5 +66526,93 @@
   "WQLC": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "ACOR": {
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - Specialty & Generic"
+  },
+  "APLG": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "BITH": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "BWEM": {
+    "sector": "",
+    "industry": ""
+  },
+  "CAV": {
+    "sector": "",
+    "industry": ""
+  },
+  "CWEM": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "CWIE": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "DRTG": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "DRTU": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "DRTW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "DWTS": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "ETHK": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "GLDU": {
+    "sector": "",
+    "industry": ""
+  },
+  "GVAI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "HWHY": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "NATX": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "NYV": {
+    "sector": "",
+    "industry": ""
+  },
+  "OILY": {
+    "sector": "Energy",
+    "industry": "Oil & Gas E&P"
+  },
+  "PREI": {
+    "sector": "",
+    "industry": ""
+  },
+  "SLVK": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "UWTU": {
+    "sector": "",
+    "industry": ""
+  },
+  "VUSM": {
+    "sector": "",
+    "industry": ""
   }
 }
