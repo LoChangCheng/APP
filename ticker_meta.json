@@ -66614,5 +66614,13 @@
   "VUSM": {
     "sector": "",
     "industry": ""
+  },
+  "DIRT": {
+    "sector": "",
+    "industry": ""
+  },
+  "GWTT": {
+    "sector": "",
+    "industry": ""
   }
 }
