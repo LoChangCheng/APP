@@ -66622,5 +66622,53 @@
   "GWTT": {
     "sector": "",
     "industry": ""
+  },
+  "AASE": {
+    "sector": "Communication Services",
+    "industry": "Entertainment"
+  },
+  "AVRX": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology"
+  },
+  "BIEQ": {
+    "sector": "",
+    "industry": ""
+  },
+  "BSML": {
+    "sector": "",
+    "industry": ""
+  },
+  "FBLL": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies"
+  },
+  "FBLLW": {
+    "sector": "",
+    "industry": ""
+  },
+  "FMND": {
+    "sector": "Consumer Defensive",
+    "industry": "Education & Training Services"
+  },
+  "GATR": {
+    "sector": "",
+    "industry": ""
+  },
+  "JBAI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SLTE": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "TBIT": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "WNTN": {
+    "sector": "",
+    "industry": ""
   }
 }
