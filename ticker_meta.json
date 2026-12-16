@@ -66670,5 +66670,89 @@
   "WNTN": {
     "sector": "",
     "industry": ""
+  },
+  "009836.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "DI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "EQW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "FIV": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "FIVG": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "FIVV": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "ISEM": {
+    "sector": "",
+    "industry": ""
+  },
+  "KEI": {
+    "sector": "",
+    "industry": ""
+  },
+  "KGRD": {
+    "sector": "",
+    "industry": ""
+  },
+  "LO": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "MCA": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "MOME": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "MUL": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "NTAQ": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "NTAQU": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "NTAQW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "OOOO": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "QU": {
+    "sector": "",
+    "industry": ""
+  },
+  "SGIV": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "TOOO": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "WUN": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
