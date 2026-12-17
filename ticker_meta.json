@@ -66754,5 +66754,61 @@
   "WUN": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "8058.TW": {
+    "sector": "Basic Materials",
+    "industry": "Specialty Chemicals"
+  },
+  "AAIB": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "AMIB": {
+    "sector": "",
+    "industry": ""
+  },
+  "BERK": {
+    "sector": "",
+    "industry": ""
+  },
+  "FYEG": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "JDVM": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "JEMP": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "JOHI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "LIS": {
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery"
+  },
+  "MSIB": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "MTLX": {
+    "sector": "",
+    "industry": ""
+  },
+  "TAIV": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "WAGI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "XCLO": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
