@@ -66810,5 +66810,33 @@
   "XCLO": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "4565.TWO": {
+    "sector": "Industrials",
+    "industry": "Specialty Industrial Machinery"
+  },
+  "7801.TWO": {
+    "sector": "Technology",
+    "industry": "Software - Infrastructure"
+  },
+  "7843.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "7861.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "7872.TWO": {
+    "sector": "",
+    "industry": ""
+  },
+  "7901.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "JUSE": {
+    "sector": "",
+    "industry": ""
   }
 }
