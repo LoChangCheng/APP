@@ -66838,5 +66838,21 @@
   "JUSE": {
     "sector": "",
     "industry": ""
+  },
+  "00427A.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "BELW": {
+    "sector": "",
+    "industry": ""
+  },
+  "FFM": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies"
+  },
+  "LARSU": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies"
   }
 }
