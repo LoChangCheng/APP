@@ -66854,5 +66854,37 @@
   "LARSU": {
     "sector": "Financial Services",
     "industry": "Shell Companies"
+  },
+  "7874.TW": {
+    "sector": "",
+    "industry": ""
+  },
+  "AATD": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "ANGG": {
+    "sector": "",
+    "industry": ""
+  },
+  "ANGV": {
+    "sector": "",
+    "industry": ""
+  },
+  "DQDE": {
+    "sector": "",
+    "industry": ""
+  },
+  "ENGY": {
+    "sector": "",
+    "industry": ""
+  },
+  "TMSD": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "TMUN": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
