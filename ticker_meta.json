@@ -66886,5 +66886,29 @@
   "TMUN": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "EGGZ": {
+    "sector": "",
+    "industry": ""
+  },
+  "POLS": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SPYB": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SPYP": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "TMKR": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "TMQQ": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
