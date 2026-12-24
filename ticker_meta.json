@@ -66910,5 +66910,33 @@
   "TMQQ": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "IPXX": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "IPXXU": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "IPXXW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "OAKH": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "QNDB": {
+    "sector": "",
+    "industry": ""
+  },
+  "QNDP": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "RWT-B": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
