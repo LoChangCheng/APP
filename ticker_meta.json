@@ -66938,5 +66938,65 @@
   "RWT-B": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "009838.TW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "6599.TWO": {
+    "sector": "Technology",
+    "industry": "Computer Hardware"
+  },
+  "7762.TWO": {
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - General"
+  },
+  "7881.TWO": {
+    "sector": "",
+    "industry": ""
+  },
+  "AMBX": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "AXMVV": {
+    "sector": "",
+    "industry": ""
+  },
+  "CBIF": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "EIGQ": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "EIGQW": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "FLEXV": {
+    "sector": "",
+    "industry": ""
+  },
+  "HTI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "KBR-V": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "MTXL": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology"
+  },
+  "SPDI": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "SPUR": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
