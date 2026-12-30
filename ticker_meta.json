@@ -66998,5 +66998,17 @@
   "SPUR": {
     "sector": "Unknown",
     "industry": "Unknown"
+  },
+  "GLTK": {
+    "sector": "Communication Services",
+    "industry": "Telecom Services"
+  },
+  "NTEN": {
+    "sector": "Unknown",
+    "industry": "Unknown"
+  },
+  "TBFB": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
